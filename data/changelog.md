@@ -49,3 +49,7 @@
 ## 2026-11-23
 - Total: 2207 contractors
 - Removed - no longer on EVITP list (1): Moran Electrical Contracting (illinois)
+
+## 2026-11-30
+- Total: 2208 contractors
+- Added (1): All-Electric California (california)
