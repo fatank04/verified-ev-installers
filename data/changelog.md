@@ -53,3 +53,8 @@
 ## 2026-11-30
 - Total: 2208 contractors
 - Added (1): All-Electric California (california)
+
+## 2026-12-07
+- Total: 2212 contractors
+- Added (5): Electric West (washington); Ground Zero Electric, LLC (kentucky); Ground Zero Electric, LLC (ohio); Newsome Electrical Construction, LLC (georgia); Waveform Power Group, LLC (florida)
+- Removed - no longer on EVITP list (1): Shores Electric (washington)
