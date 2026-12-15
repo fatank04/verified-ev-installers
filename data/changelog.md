@@ -58,3 +58,7 @@
 - Total: 2212 contractors
 - Added (5): Electric West (washington); Ground Zero Electric, LLC (kentucky); Ground Zero Electric, LLC (ohio); Newsome Electrical Construction, LLC (georgia); Waveform Power Group, LLC (florida)
 - Removed - no longer on EVITP list (1): Shores Electric (washington)
+
+## 2026-12-15
+- Total: 2214 contractors
+- Added (2): Blue House Electric, LLC (california); Travis Inc. (new-jersey)
