@@ -66,3 +66,8 @@
 ## 2026-12-21
 - Total: 2215 contractors
 - Added (1): Income Power, Inc. (washington)
+
+## 2026-12-28
+- Total: 2185 contractors
+- Added (2): PAR Western Line Contractors, LLC – Rancho Cucamonga (california); Viva Electric & Solar, Inc. (california)
+- Removed - no longer on EVITP list (32): AWS Electric, Inc. (california); Ace Electrical Contractors, Inc. (california); Allstate Sales Group (california); California Clean Transportation (california); Cico Electrical Contractors (california); Columbia Riber Electric Maintenance (california); CommWave (california); Envirospark Energy Solutions, Inc. (california); Evolution Electrical Contractors, LLC (california); Garcia Electrical Contractor (california); Gentec Services, Inc. (california); Jovi Electric, LLC (california); Mann Electric (california); Mr. Electric of Inglewood (california); Mr. Electric of Palo Alto (california); Mr. Electric of Riverside (california); New River Electrical Corporation (california); Ngoc Thanh Electric (california); On-Target Electric (california); PAR Electrical Contractors, Inc. (california); Phazer Electric (california); Plug Charge Go, Inc. (california); Power Net Electric, Inc. (california); Pro-Cal Electrical Contracting (california); RPK Electric (california); Regenesis Energy INC (california); S Electric and Controls LLC (california); Shelton & Case Electric, LLC (california); Southland E & i Services, Inc. (california); Tiger Electric Group (california); Tilson Technology Management, Inc. (california); Voltage Source, Inc. (california)
